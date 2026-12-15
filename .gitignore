@@ -1,0 +1,5 @@
+/mtproxy-check
+*.exe
+dist/
+.gocache/
+coverage.out
